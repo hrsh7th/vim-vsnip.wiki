@@ -15,7 +15,7 @@
 {
   "link": {
     "prefix": "link",
-    "body": "[$TM_SELECTED_TEXT$1]($2)"
+    "body": "[${1:$TM_SELECTED_TEXT}]($2)"
   }
 }
 ```
